@@ -12,7 +12,7 @@
   <meta property="og:description" content="Current projects and interests: a smart greenhouse, 3D printing, robotics, amateur radio and teaching.">
   <meta property="og:image" content="https://reematcs.github.io/assets/img/og.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#13253E">
+  <meta name="theme-color" content="#0B0B0C">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/deck-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -22,17 +22,18 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Reem Mokhtar",
+    "alternateName": "occupiedbrain",
     "url": "https://reematcs.github.io/",
     "jobTitle": "Computer scientist",
     "address": { "@type": "PostalAddress", "addressLocality": "Jeddah", "addressCountry": "SA" },
-    "sameAs": ["https://github.com/reematcs", "https://www.linkedin.com/in/reematcs"]
+    "sameAs": ["https://github.com/reematcs", "https://www.linkedin.com/in/reematcs", "https://x.com/occupiedbrain"]
   }
   </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
 
-<header class="bar">
+<header class="bar zone-black">
   <div class="wrap">
     <a class="mark" href="#top" aria-label="Reem Mokhtar, top of page">Reem Mokhtar<span>.</span></a>
     <nav aria-label="Sections">
@@ -50,11 +51,14 @@
 <main id="main">
 
   <!-- ================= TOP ================= -->
-  <div class="hero" id="top">
+  <div class="hero zone-black" id="top">
     <div class="wrap">
       <div>
         <p class="label">Computer scientist · Jeddah, Saudi Arabia</p>
-        <h1>Reem<br>Mokhtar</h1>
+        <div class="name">
+          <h1><span class="h1-a">Reem</span><br><span class="h1-b">Mokhtar</span></h1>
+          <p class="hand aka"><svg class="scribble" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M33 35C19 33 9 23 8 6"/><path d="M2 14 8 5l8 8"/></svg><span>a.k.a. occupiedbrain</span></p>
+        </div>
         <p class="lead">My name is Reem Mokhtar, and I am a computer scientist based in Jeddah. I hold three degrees in computer science and have taught the subject at university level, in addition to working in software, data analysis and IT management.</p>
         <p class="lead">In short, I am currently interested in hands-on engineering: a smart greenhouse run by Raspberry Pi computers and ESP32 microcontrollers, 3D printing, robotics and amateur radio. This page gives an indication of the broad direction of my current projects.</p>
         <ul class="facts" aria-label="About me, in short">
@@ -64,7 +68,8 @@
         </ul>
       </div>
 
-      <!-- A roshan: the projecting wooden window of a Hijazi townhouse. Drawn for this page. -->
+      <!-- A roshan, drawn for this page. -->
+      <figure class="hero-fig">
       <svg class="hero-art" viewBox="0 0 300 420" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
         <defs>
           <pattern id="lattice" width="10" height="10" patternUnits="userSpaceOnUse">
@@ -92,11 +97,16 @@
         </g>
         <text transform="translate(282 213) rotate(90)" text-anchor="middle" stroke="none">ROSHAN · HO 1:87</text>
       </svg>
+      <figcaption>
+        <svg class="scribble" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M33 35C19 33 9 23 8 6"/><path d="M2 14 8 5l8 8"/></svg>
+        <span>A roshan: the projecting wooden window of a Hijazi townhouse.</span>
+      </figcaption>
+      </figure>
     </div>
   </div>
 
   <!-- ================= NOW ================= -->
-  <section id="now">
+  <section id="now" class="zone-yellow">
     <div class="wrap">
       <div class="sec-head">
         <p class="label">Updated December 2026</p>
@@ -117,13 +127,31 @@
           <p>A desk clock for a neurodivergent child or teenager, away from big tech. The core has been built and tested, and trials with people are the next step.</p></li>
       </ul>
     </div>
+    <!-- Decoration only: a duck that walks along the edge as the page is scrolled. -->
+    <div class="duck-track" aria-hidden="true">
+      <div class="duck-walk">
+        <svg class="duck" viewBox="0 0 66 58" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <g class="leg-a" stroke="#0B0B0C" stroke-width="3"><path d="M26 42v11h7"/></g>
+          <g class="leg-b" stroke="#0B0B0C" stroke-width="3"><path d="M34 42v11h7"/></g>
+          <g class="body">
+            <path d="M12 27 3 19l12 3z" fill="#0B0B0C"/>
+            <ellipse cx="29" cy="32" rx="18" ry="12.5" fill="#0B0B0C"/>
+            <circle cx="45" cy="17" r="9.5" fill="#0B0B0C"/>
+            <path d="M52.5 14.2c4.2-1.3 8.6-.9 11 .7 1.7 1.1 1.7 3.1 0 4.2-2.4 1.6-6.8 2-11 .7z" fill="#FFFFFF" stroke="#0B0B0C" stroke-width="1.8"/>
+            <circle cx="47" cy="15" r="1.9" fill="#FFFFFF"/>
+            <path d="M19 30c5 7 13 7 18 0" stroke="#FFD100" stroke-width="2.5"/>
+          </g>
+        </svg>
+        <span class="hand duck-note">not to scale</span>
+      </div>
+    </div>
   </section>
 
   <!-- ================= PROJECTS ================= -->
   <section id="projects">
     <div class="wrap">
       <div class="sec-head">
-        <h2>Projects and interests</h2>
+        <h2><span class="hl">Projects and interests</span></h2>
         <p>Most of this work resides in private repositories, hence the descriptions below.</p>
       </div>
 
@@ -170,12 +198,13 @@
           <figure>
             <div class="shot"><img src="assets/img/townhouse.webp" width="1200" height="857" loading="lazy" alt="A 3D model of a Hijazi townhouse with a crenellated roof, arched windows and three projecting wooden windows with lattice screens."></div>
             <figcaption>One of the townhouses for the Al-Balad model, rendered from its OpenSCAD description. The projecting windows are the rawasheen.</figcaption>
+            <p class="hand fig-note"><svg class="scribble" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M33 35C19 33 9 23 8 6"/><path d="M2 14 8 5l8 8"/></svg><span>At 1:87, a person is 2 cm tall.</span></p>
           </figure>
         </div>
         <div>
           <p class="label">3D printing</p>
           <h3>3D printing and a model of Al-Balad</h3>
-          <p>I run a multi-color filament printer (Creality K2 Combo) and Elegoo resin printers, and I carry out their maintenance and repairs myself. The projects so far include cases and mounts for the greenhouse’s sensors and cameras, the parts for a science-fair robot, club plaques and toys.</p>
+          <p>I run a multi-color filament printer (Creality K2 Combo) and Elegoo resin printers, and I carry out their maintenance and repairs myself. The projects so far include cases and mounts for the greenhouse’s sensors and cameras, the parts for a robot built in a school project, club plaques and toys.</p>
           <p>The largest of these is a scale model (HO, 1:87) of Al-Balad, the historic district of Jeddah and a UNESCO World Heritage Site. At this scale the real district would measure about 5.7 m across; the layout is therefore a selected and compressed set of blocks, to be built block by block.</p>
           <p>The buildings are described in code (OpenSCAD), which allows for many townhouses to be generated from one parametric description. The walls are printed in filament. However, the wooden lattice screens of the projecting windows (rawasheen) are too fine for a filament printer at this scale, hence they are printed in resin and glued on.</p>
           <p class="note">The parts are adapted from published models or designed in code with AI help.</p>
@@ -196,7 +225,6 @@
           <h3>Microduck and the robotics lessons</h3>
           <p>I am building a Microduck, a small walking robot duck with 15 servo motors. The design is a published one: the community’s <a href="https://github.com/fanhao375/microduck-replica">microduck-replica</a> project, which rebuilds <a href="https://pollen-robotics.com/microduck/">Pollen Robotics’ Microduck</a> with Feetech servos.</p>
           <p>I want to learn robotics as well, and not only assemble the robot. Hence the build is accompanied by a course of interactive lessons in three phases: 1) the ideas behind every part that was ordered, 2) the build itself, and 3) the testing of each part and then of the whole robot. 12 of a planned 72 lessons have been written.</p>
-          <p class="note">The lessons were built with AI coding assistants, and every number in them is traced to a source.</p>
           <ul class="tags" aria-label="Built with"><li>15 servos</li><li>Radxa Zero 3W</li><li>3D-printed parts</li></ul>
         </div>
       </article>
@@ -214,7 +242,9 @@
           <h3>Amateur radio</h3>
           <p>I am a member of the Saudi Amateur Radio Society, and I am studying for the Saudi license, for which I am registered to sit the exam. My interest is mainly in emergency communication, i.e. what remains available when the conventional communication infrastructure fails.</p>
           <p>I study from a course of 64 interactive lessons, which are based on the regulator’s published rules and give the Arabic terms next to the English ones, in addition to a Morse trainer for daily practice.</p>
-          <p class="note">These lessons were also built with AI coding assistants, from the official sources.</p>
+          <p class="morse"><span class="morse-code" role="img" aria-label="Morse code: dash dot dash dot, then dash dash dot dash"><i class="dah"></i><i class="dit"></i><i class="dah"></i><i class="dit"></i><i class="gap"></i><i class="dah"></i><i class="dah"></i><i class="dit"></i><i class="dah"></i></span><span class="morse-cap">CQ: the general call to any station</span></p>
+          <p class="course"><a class="cta" href="https://claude.ai/artifact/9V26BxNTop3nkZyb4icdek">Open the course <span aria-hidden="true">→</span></a><span class="stamp">Draft</span></p>
+          <p class="note">I built the course with Claude, an AI assistant, and the sources are cited in each lesson. It is still in draft.</p>
           <ul class="tags" aria-label="Topics"><li>Radio rules</li><li>Antennas</li><li>Morse</li><li>Arabic and English</li></ul>
         </div>
       </article>
@@ -283,8 +313,11 @@
     </div>
   </section>
 
+  <!-- The page changes register here: what follows is the formal record. -->
+  <div class="seam"><p>From here on: the formal record</p></div>
+
   <!-- ================= TEACHING ================= -->
-  <section id="teaching">
+  <section id="teaching" class="formal">
     <div class="wrap">
       <div class="sec-head">
         <h2>Teaching</h2>
@@ -292,8 +325,8 @@
       </div>
       <div class="split">
         <ul class="roles">
-          <li><span class="when">Sep – Oct 2026</span><div><strong>Volunteer coach, school science-fair project</strong><span class="where">Jeddah</span>
-            <p>Coached three 12-year-old students who built a toe-controlled robotic “sixth finger” for their school science fair. The sessions covered wiring sensors and motors, measuring with a multimeter, programming a microcontroller (ESP32), 3D-printed parts, and an experiment to test the design. I prepared a step-by-step guide for each session.</p></div></li>
+          <li><span class="when">Sep – Oct 2026</span><div><strong>Volunteer coach, school project</strong><span class="where">Jeddah</span>
+            <p>Coached three 12-year-old students who built a toe-controlled robotic “sixth finger” for a school project. The sessions covered wiring sensors and motors, measuring with a multimeter, programming a microcontroller (ESP32), 3D-printed parts, and an experiment to test the design. I prepared a step-by-step guide for each session.</p></div></li>
           <li><span class="when">Spring 2018, Fall 2014</span><div><strong>Teaching assistant</strong><span class="where">Duke University, Durham NC, USA</span>
             <p>Spring 2018, CompSci 334: Formal Languages and Automata (20 students): grading, substitute lectures, and proctored exams. Fall 2014, CompSci 201: Data Structures &amp; Algorithms (over 200 students): grading, recitation sessions, and proctored exams.</p></div></li>
           <li><span class="when">Jun 2011 – May 2012</span><div><strong>Lecturer (computer science labs)</strong><span class="where">King Abdulaziz University, Jeddah</span>
@@ -301,17 +334,23 @@
           <li><span class="when">Spring 2007</span><div><strong>Teaching assistant, Programming Languages</strong><span class="where">DePaul University, Chicago, USA</span>
             <p>Graded assignments and answered students’ questions for a course of over 200 undergraduates.</p></div></li>
         </ul>
-        <div class="panel">
-          <h3>When I teach</h3>
-          <p>My aim is for students to actually understand what they are doing first, and to be able to do it with their own hands, without taking too many detours.</p>
-          <p>I also want them to enjoy the process of trial and error.</p>
+        <div class="teach-side">
+          <div class="panel plate">
+            <h3>When I teach</h3>
+            <p>My aim is for students to actually understand what they are doing first, and to be able to do it with their own hands, without taking too many detours.</p>
+            <p>I also want them to enjoy the process of trial and error.</p>
+          </div>
+          <figure>
+            <div class="shot"><img src="assets/img/sixth-finger.webp" width="1100" height="455" loading="lazy" alt="A rendering of a robotic finger: three black segments joined by flexible hinges, on a mount that straps to the hand."></div>
+            <figcaption>The sixth finger built in the school project, as a rendering. The finger segments are adapted from Gyrobot’s <a href="https://www.thingiverse.com/thing:380665">Flexy-Hand 2</a>, and the hinge and hand mount from laxmangordon’s <a href="https://github.com/laxmangordon/Third-Thumb-Project">Third Thumb Project</a>. Image: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</figcaption>
+          </figure>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ================= BACKGROUND ================= -->
-  <section id="background">
+  <section id="background" class="formal">
     <div class="wrap">
       <div class="sec-head">
         <h2>Background</h2>
@@ -345,17 +384,13 @@
           </ul>
         </div>
       </div>
-      <div class="panel" style="margin-top: var(--gap)">
-        <h3>A note on AI</h3>
-        <p>The greenhouse software, the lessons, the clock and the 3D models described on this page were built with AI coding assistants. My part is in specifying what is to be built, testing it, and checking the result. This site was built in the same manner.</p>
-      </div>
     </div>
   </section>
 
 </main>
 
 <!-- ================= CONTACT ================= -->
-<footer id="contact">
+<footer id="contact" class="zone-black">
   <div class="wrap">
     <div>
       <h2>Contact</h2>
@@ -363,9 +398,10 @@
       <div class="links">
         <a href="https://www.linkedin.com/in/reematcs">LinkedIn</a>
         <a href="https://github.com/reematcs">GitHub</a>
+        <a href="https://x.com/occupiedbrain">X (Twitter)</a>
       </div>
     </div>
-    <p class="fine">Reem Mokhtar · Jeddah · Updated December 2026<br>Plain HTML and CSS. No trackers and no cookies.<br>Fonts: Atkinson Hyperlegible, JetBrains Mono and a subset of Saira, under the SIL Open Font License.</p>
+    <p class="fine">Reem Mokhtar · Jeddah · Updated December 2026<br>Plain HTML and CSS. No trackers, no cookies, one duck.<br>Fonts: Atkinson Hyperlegible, JetBrains Mono, Caveat and a subset of Saira, under the SIL Open Font License.</p>
   </div>
 </footer>
 
