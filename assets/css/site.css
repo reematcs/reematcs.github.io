@@ -172,7 +172,8 @@ ul { margin: 0; padding: 0; list-style: none; }
   font-family: var(--f-hand); font-size: 1.5rem; letter-spacing: 0.01em; line-height: 1.15; color: var(--white);
   transform: rotate(-2deg); transform-origin: left center;
 }
-.hero-fig .scribble { color: var(--yellow); }
+/* Beside the drawing's foot: mirrored, so that its head points up and in at the roshan. */
+.hero-fig .scribble { color: var(--yellow); transform: scaleX(-1); margin: -0.9rem 0 0 0.9rem; }
 
 /* ---------- Sections ---------- */
 section { padding: clamp(2.75rem, 6vw, 5rem) 0; }
@@ -200,6 +201,12 @@ section { padding: clamp(2.75rem, 6vw, 5rem) 0; }
 }
 .now h3 { font-size: 1.6rem; font-weight: 600; line-height: 1.05; align-self: center; }
 .now p { grid-column: 2; color: #2B2E33; font-size: 1rem; line-height: 1.5; }
+/* Each ticket leads to its project further down. The link is the heading; its area is the whole ticket. */
+.now li { position: relative; }
+.now h3 a, .now h3 a:hover { color: inherit; background: none; text-decoration: none; }
+.now h3 a::after { content: ""; position: absolute; inset: 0; }
+.now li:hover h3 a, .now h3 a:focus-visible { text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 0.14em; text-underline-offset: 0.14em; }
+.now .go { font-family: var(--f-mono); font-size: 0.6em; vertical-align: 0.15em; color: #5A5F66; }
 
 /* The duck walks along the lower edge of the yellow board as the page is scrolled.
    It moves only where the browser can tie an animation to scrolling, and never when
@@ -355,7 +362,7 @@ footer .fine { font-family: var(--f-mono); font-size: 0.72rem; line-height: 1.7;
   /* The drawing follows the text, small, with its caption beside it. */
   .hero-fig { justify-self: start; max-width: 23rem; margin-top: 0.75rem; display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0.9rem; align-items: center; }
   .hero-fig figcaption { margin-top: 0; transform: none; }
-  .hero-fig .scribble { transform: rotate(-90deg); }
+  .hero-fig .scribble { transform: rotate(-90deg); margin: 0; }
   /* The moniker moves under the name, with its arrow pointing up at it. */
   .hero h1 { margin-bottom: 0.9rem; }
   .aka { position: static; margin: 0 0 1.7rem; transform: rotate(-2deg); }
