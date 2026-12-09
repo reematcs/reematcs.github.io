@@ -141,7 +141,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* The moniker, handwritten beside the first name. Its place is measured in units of the name's own size. */
 .name { position: relative; }
 .aka {
-  position: absolute; left: calc(var(--h1) * 2.14); top: calc(var(--h1) * 0.3); margin: 0;
+  position: absolute; left: calc(var(--h1) * 2.86); top: calc(var(--h1) * 0.3); margin: 0;
   display: flex; gap: 0.4rem; align-items: flex-start; white-space: nowrap; color: var(--white);
   transform: rotate(-4deg); transform-origin: left center;
 }
