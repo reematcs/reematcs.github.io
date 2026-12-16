@@ -59,6 +59,7 @@
           <h1><span class="h1-a">Reem T.</span><br><span class="h1-b">Mokhtar</span></h1>
           <p class="hand aka"><svg class="scribble" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M33 35C19 33 9 23 8 6"/><path d="M2 14 8 5l8 8"/></svg><span>a.k.a. occupiedbrain</span></p>
         </div>
+        <p class="shortcut"><a href="#contact"><span>Order a 3D print</span> <span lang="ar" dir="rtl">اطلب مطبوعة ثلاثية الأبعاد</span></a></p>
         <p class="lead">My name is Reem T. Mokhtar, and I am a computer scientist based in Jeddah. I hold three degrees in computer science and have taught the subject at university level, in addition to working in software, data analysis and IT management.</p>
         <p class="lead">In short, I am currently interested in hands-on engineering: a smart greenhouse run by Raspberry Pi computers and ESP32 microcontrollers, 3D printing, robotics and amateur radio. This page gives an indication of the broad direction of my current projects.</p>
         <ul class="facts" aria-label="About me, in short">
@@ -209,6 +210,12 @@
           <p>The buildings are described in code (OpenSCAD), which allows for many townhouses to be generated from one parametric description. The walls are printed in filament. However, the wooden lattice screens of the projecting windows (rawasheen) are too fine for a filament printer at this scale, hence they are printed in resin and glued on.</p>
           <p class="note">The parts are adapted from published models.</p>
           <ul class="tags" aria-label="Built with"><li>Creality K2 Combo</li><li>Elegoo resin printers</li><li>OpenSCAD</li></ul>
+          <div class="orders">
+            <h4><span>3D prints to order</span> <span lang="ar" dir="rtl">الطباعة حسب الطلب</span></h4>
+            <p>I design and print personal pieces for individuals, as well as logos for companies. A piece can be made to hang on a wall, to stand on a desk, or for whatever purpose suits the client. To place an order, please contact me through the form.</p>
+            <p lang="ar" dir="rtl">أصمّم وأطبع قطعًا شخصية للأفراد وشعارات للشركات، للتعليق على الحائط أو للعرض على المكتب أو لأي غرض يناسب العميل. للطلب، يُرجى التواصل معي عبر النموذج.</p>
+            <a class="cta" href="#contact">Order a 3D print · اطلب قطعتك</a>
+          </div>
         </div>
       </article>
 
@@ -392,20 +399,77 @@
 </main>
 
 <!-- ================= CONTACT ================= -->
-<footer id="contact" class="zone-black">
+<section id="contact" class="contact zone-black">
   <div class="wrap">
     <div>
       <h2>Contact</h2>
-      <p>I can be reached through LinkedIn.</p>
+      <p>To request a 3D print, or to write to me about anything else, please use this form. I can also be reached through LinkedIn.</p>
+      <p lang="ar" dir="rtl">لطلب تصميم وطباعة ثلاثية الأبعاد، أو للتواصل معي في أي موضوع آخر، يُرجى تعبئة هذا النموذج.</p>
       <div class="links">
         <a href="https://www.linkedin.com/in/reematcs">LinkedIn</a>
         <a href="https://github.com/reematcs">GitHub</a>
         <a href="https://x.com/occupiedbrain">X (Twitter)</a>
       </div>
     </div>
-    <p class="fine">Reem T. Mokhtar · Jeddah · Updated December 2026<br>Plain HTML and CSS. No trackers, no cookies, one duck.<br>Fonts: Atkinson Hyperlegible, JetBrains Mono, Caveat and a subset of Saira, under the SIL Open Font License.</p>
+
+    <form id="contact-form" autocomplete="on">
+      <fieldset class="topic">
+        <legend><span>What is it about?</span> <span lang="ar" dir="rtl">موضوع الرسالة</span></legend>
+        <label><input type="radio" name="Topic" value="Design a 3D print" checked> <span>Design a 3D print</span> <span lang="ar" dir="rtl">تصميم وطباعة ثلاثية الأبعاد</span></label>
+        <label><input type="radio" name="Topic" value="Something else"> <span>Something else</span> <span lang="ar" dir="rtl">موضوع آخر</span></label>
+      </fieldset>
+
+      <label class="field"><span class="cap"><span>Full name</span> <span lang="ar" dir="rtl">الاسم الكامل</span></span>
+        <input type="text" name="Name" required pattern="\s*\S+\s+\S.*" title="First and last name · الاسم الأول واسم العائلة" maxlength="80" autocomplete="name" dir="auto"></label>
+
+      <div class="pair">
+        <label class="field"><span class="cap"><span>Email</span> <span lang="ar" dir="rtl">البريد الإلكتروني</span></span>
+          <input type="email" name="email" required autocomplete="email" dir="ltr"></label>
+        <label class="field"><span class="cap"><span>Phone (WhatsApp)</span> <span lang="ar" dir="rtl">رقم الجوال (واتساب)</span></span>
+          <input type="tel" name="Phone" required pattern="[0-9٠-٩+\s\-\(\)]{8,20}" title="A phone number, for example 05XXXXXXXX · رقم جوال" autocomplete="tel" dir="ltr"></label>
+      </div>
+
+      <label class="field"><span class="cap"><span>Description</span> <span lang="ar" dir="rtl">الوصف</span></span>
+        <textarea name="Description" rows="5" required maxlength="1500" dir="auto"></textarea></label>
+
+      <fieldset class="order" id="order">
+        <legend><span>Your 3D print</span> <span lang="ar" dir="rtl">تفاصيل القطعة</span></legend>
+        <div class="pair">
+          <label class="field"><span class="cap"><span>Size, longest side</span> <span lang="ar" dir="rtl">المقاس، أطول ضلع</span></span>
+            <select name="Size">
+              <option value="Not sure yet">Not sure yet · لست متأكدًا</option>
+              <option value="Small, up to 10 cm">Small, up to 10 cm · صغير</option>
+              <option value="Medium, about 18 cm">Medium, about 18 cm · متوسط</option>
+              <option value="Large, about 25 cm">Large, about 25 cm · كبير</option>
+              <option value="Extra large, up to 34 cm">Extra large, up to 34 cm · كبير جدًا</option>
+            </select></label>
+          <label class="field"><span class="cap"><span>Exact size, if known</span> <span lang="ar" dir="rtl">المقاس بالضبط</span></span>
+            <input type="text" name="Exact_size" maxlength="80" dir="auto" placeholder="20 × 15 cm"></label>
+        </div>
+        <p class="pics"><strong>Pictures:</strong> please attach them to the email before you send it.</p>
+        <p class="pics" lang="ar" dir="rtl"><strong>الصور:</strong> يُرجى إرفاقها بالرسالة قبل إرسالها.</p>
+      </fieldset>
+
+      <button type="submit" disabled><span>Continue by email</span> <span lang="ar" dir="rtl">المتابعة عبر البريد الإلكتروني</span></button>
+      <noscript><p class="small">This form needs JavaScript. Otherwise, please write to me through LinkedIn.</p></noscript>
+      <div class="next" id="form-next" role="status" tabindex="-1" hidden>
+        <p><strong>One step remains.</strong> Your email app should now show the message. Please attach any pictures and press Send there.</p>
+        <p lang="ar" dir="rtl"><strong>بقيت خطوة واحدة.</strong> ستظهر الرسالة في تطبيق البريد لديك. يُرجى إرفاق الصور ثم الضغط على «إرسال» هناك.</p>
+        <p>If it did not open, please send the message yourself to:<br><span lang="ar" dir="rtl">إذا لم يفتح التطبيق، أرسل الرسالة بنفسك إلى:</span><br><strong id="form-address" dir="ltr"></strong></p>
+        <p class="again"><a id="form-link" href="#contact">Open the email again · فتح الرسالة مجددًا</a> <button type="button" id="form-copy">Copy the message · نسخ الرسالة</button></p>
+      </div>
+      <p class="small">This site neither receives nor stores what you write here; the message goes from your email to mine.</p>
+      <p class="small" lang="ar" dir="rtl">لا يستقبل هذا الموقع ما تكتبه هنا ولا يحفظه؛ تنتقل الرسالة من بريدك إلى بريدي مباشرة.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="zone-black">
+  <div class="wrap">
+    <p class="fine">Reem T. Mokhtar · Jeddah · Updated December 2026<br>Plain HTML and CSS, with a short script for the form. No trackers, no cookies, one duck.<br>Fonts: Atkinson Hyperlegible, JetBrains Mono, Caveat and a subset of Saira, under the SIL Open Font License.</p>
   </div>
 </footer>
 
+<script src="assets/js/contact.js"></script>
 </body>
 </html>
