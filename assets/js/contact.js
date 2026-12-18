@@ -20,7 +20,29 @@
 
   function value(name) { return form.elements[name].value.trim(); }
   function isOrder() { return value("Topic") === "Design a 3D print"; }
-  function showOrder() { order.hidden = order.disabled = !isOrder(); }
+  function showOrder() { order.hidden = order.disabled = !isOrder(); showDelivery(); }
+
+  /* Delivery (Reem, 18 Dec): pickup at Atay needs no address; delivery in Jeddah and shipping ask for one. */
+  var HINTS = {
+    "Delivery in Jeddah": ["Address in Jeddah", "\u0627\u0644\u0639\u0646\u0648\u0627\u0646 \u0641\u064a \u062c\u062f\u0629",
+      "The district, and a Google Maps pin or the street address.", "\u0627\u0644\u062d\u064a\u060c \u0645\u0639 \u0631\u0627\u0628\u0637 \u0627\u0644\u0645\u0648\u0642\u0639 \u0639\u0644\u0649 \u062e\u0631\u0627\u0626\u0637 \u062c\u0648\u062c\u0644 \u0623\u0648 \u0627\u0644\u0639\u0646\u0648\u0627\u0646."],
+    "Shipping outside Jeddah": ["Shipping address", "\u0639\u0646\u0648\u0627\u0646 \u0627\u0644\u0634\u062d\u0646",
+      "The city and the full address (the national address, if you have it).", "\u0627\u0644\u0645\u062f\u064a\u0646\u0629 \u0648\u0627\u0644\u0639\u0646\u0648\u0627\u0646 \u0643\u0627\u0645\u0644\u064b\u0627 (\u0627\u0644\u0639\u0646\u0648\u0627\u0646 \u0627\u0644\u0648\u0637\u0646\u064a \u0625\u0646 \u0648\u062c\u062f)."]
+  };
+  var addressField = document.getElementById("address-field");
+  var addressBox = form.elements.Address;
+  function showDelivery() {
+    var hint = isOrder() && HINTS[value("Delivery")];
+    document.getElementById("pickup-note").hidden = !!hint;
+    addressField.hidden = addressBox.disabled = !hint;
+    addressBox.required = !!hint;
+    if (hint) {
+      document.getElementById("address-en").textContent = hint[0];
+      document.getElementById("address-ar").textContent = hint[1];
+      document.getElementById("address-hint").textContent = hint[2];
+      document.getElementById("address-hint-ar").textContent = hint[3];
+    }
+  }
 
   form.addEventListener("change", showOrder);
   window.addEventListener("pageshow", showOrder);
@@ -40,6 +62,9 @@
     if (isOrder()) {
       lines.push("Size: " + value("Size"));
       if (value("Exact_size")) lines.push("Exact size: " + value("Exact_size"));
+      lines.push("Delivery: " + value("Delivery"));
+      if (!addressBox.disabled) lines.push("Address: " + value("Address"));
+      lines.push("Payment: " + value("Payment"));
     }
     lines.push("", value("Description"));
     if (isOrder()) lines.push("", wa
