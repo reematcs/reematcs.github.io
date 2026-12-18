@@ -64,7 +64,6 @@
       if (value("Exact_size")) lines.push("Exact size: " + value("Exact_size"));
       lines.push("Delivery: " + value("Delivery"));
       if (!addressBox.disabled) lines.push("Address: " + value("Address"));
-      lines.push("Payment: " + value("Payment"));
     }
     lines.push("", value("Description"));
     if (isOrder()) lines.push("", wa
