@@ -446,20 +446,29 @@
           <label class="field"><span class="cap"><span>Exact size, if known</span> <span lang="ar" dir="rtl">المقاس بالضبط</span></span>
             <input type="text" name="Exact_size" maxlength="80" dir="auto" placeholder="20 × 15 cm"></label>
         </div>
-        <p class="pics"><strong>Pictures:</strong> please attach them to the email before you send it.</p>
-        <p class="pics" lang="ar" dir="rtl"><strong>الصور:</strong> يُرجى إرفاقها بالرسالة قبل إرسالها.</p>
+        <p class="pics"><strong>Pictures:</strong> please attach them to the email, or send them in the WhatsApp chat.</p>
+        <p class="pics" lang="ar" dir="rtl"><strong>الصور:</strong> يُرجى إرفاقها بالرسالة، أو إرسالها في محادثة واتساب.</p>
       </fieldset>
 
-      <button type="submit" disabled><span>Continue by email</span> <span lang="ar" dir="rtl">المتابعة عبر البريد الإلكتروني</span></button>
+      <div class="send">
+        <button type="submit" name="via" value="email" disabled><span>Continue by email</span> <span lang="ar" dir="rtl">المتابعة عبر البريد الإلكتروني</span></button>
+        <button type="submit" name="via" value="whatsapp" class="wa" disabled><span>Continue on WhatsApp</span> <span lang="ar" dir="rtl">المتابعة عبر واتساب</span></button>
+      </div>
       <noscript><p class="small">This form needs JavaScript. Otherwise, please write to me through LinkedIn.</p></noscript>
       <div class="next" id="form-next" role="status" tabindex="-1" hidden>
         <p><strong>One step remains.</strong> Your email app should now show the message. Please attach any pictures and press Send there.</p>
         <p lang="ar" dir="rtl"><strong>بقيت خطوة واحدة.</strong> ستظهر الرسالة في تطبيق البريد لديك. يُرجى إرفاق الصور ثم الضغط على «إرسال» هناك.</p>
         <p>If it did not open, please send the message yourself to:<br><span lang="ar" dir="rtl">إذا لم يفتح التطبيق، أرسل الرسالة بنفسك إلى:</span><br><strong id="form-address" dir="ltr"></strong></p>
-        <p class="again"><a id="form-link" href="#contact">Open the email again · فتح الرسالة مجددًا</a> <button type="button" id="form-copy">Copy the message · نسخ الرسالة</button></p>
+        <p class="again"><a id="form-link" href="#contact">Open the email again · فتح الرسالة مجددًا</a> <button type="button" class="form-copy">Copy the message · نسخ الرسالة</button></p>
       </div>
-      <p class="small">This site neither receives nor stores what you write here; the message goes from your email to mine.</p>
-      <p class="small" lang="ar" dir="rtl">لا يستقبل هذا الموقع ما تكتبه هنا ولا يحفظه؛ تنتقل الرسالة من بريدك إلى بريدي مباشرة.</p>
+      <div class="next" id="form-next-wa" role="status" tabindex="-1" hidden>
+        <p><strong>One step remains.</strong> WhatsApp should now show the message. Please press Send, then send your pictures in the same chat.</p>
+        <p lang="ar" dir="rtl"><strong>بقيت خطوة واحدة.</strong> ستظهر الرسالة في واتساب. اضغط «إرسال»، ثم أرسل الصور في المحادثة نفسها.</p>
+        <p>If WhatsApp did not open, please send the message yourself to:<br><span lang="ar" dir="rtl">إذا لم يفتح واتساب، أرسل الرسالة بنفسك إلى:</span><br><strong id="form-number" dir="ltr"></strong></p>
+        <p class="again"><a id="form-wa-link" href="#contact" target="_blank" rel="noopener">Open WhatsApp again · فتح واتساب مجددًا</a> <button type="button" class="form-copy">Copy the message · نسخ الرسالة</button></p>
+      </div>
+      <p class="small">This site neither receives nor stores what you write here; the message goes straight from your email or WhatsApp to mine.</p>
+      <p class="small" lang="ar" dir="rtl">لا يستقبل هذا الموقع ما تكتبه هنا ولا يحفظه؛ تنتقل الرسالة من بريدك أو واتساب إليّ مباشرة.</p>
     </form>
   </div>
 </section>

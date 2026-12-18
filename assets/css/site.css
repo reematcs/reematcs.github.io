@@ -408,6 +408,9 @@ form button {
 form button:hover { background: var(--white); }
 form button:disabled { opacity: 0.6; cursor: default; }
 .pics { margin: 0; font-size: 0.98rem; }
+.send { display: flex; flex-wrap: wrap; gap: 1rem 1.25rem; }
+form button.wa { background: var(--silver); }
+form button.wa:hover { background: var(--white); }
 form button:not([type=submit]) { display: inline-block; }
 .next { padding: 1.1rem 1.2rem; background: var(--panel); border: 2px solid var(--yellow); }
 .next #form-address { color: var(--yellow); font-size: 1.1rem; overflow-wrap: anywhere; }
