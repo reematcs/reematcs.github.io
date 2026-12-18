@@ -314,6 +314,11 @@ figcaption { margin-top: 1.1rem; font-family: var(--f-mono); font-size: 0.74rem;
 /* What can be ordered, and the way to the form */
 .orders { margin-top: 1.6rem; padding: 1.2rem 1.3rem 1.4rem; background: var(--panel); border: 2px solid var(--ink); border-left: 0.6rem solid var(--yellow); }
 .orders h4 { margin: 0 0 0.6rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; font-family: var(--f-display); font-size: 1.5rem; line-height: 1.2; }
+/* The lattice (github-profile/picture-1-lattice.png, the R.T.M. cards' front frame; Reem, 18 Dec): yellow
+   diagonal lines on black with the silver diamond in the middle, across the top of the orders notice and of Contact. */
+.lattice { height: 48px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3ClinearGradient id='s' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23C5C9CF'/%3E%3Cstop offset='0.5' stop-color='%23F2F3F5'/%3E%3Cstop offset='1' stop-color='%23B4B8C0'/%3E%3C/linearGradient%3E%3Cpath d='M24 0L48 24L24 48L0 24Z' fill='%230B0B0C'/%3E%3Cpath d='M24 11L37 24L24 37L11 24Z' fill='url(%23s)'/%3E%3C/svg%3E") center / 48px 48px no-repeat, url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M0 0L24 24M24 0L0 24' stroke='%23FFD100' stroke-width='2.2'/%3E%3C/svg%3E") center / 24px 24px, #0B0B0C; }
+.orders > .lattice { margin: -1.2rem -1.3rem 1.1rem -1.3rem; }
+.contact > .lattice { margin: calc(-1 * clamp(2.5rem, 6vw, 4rem)) 0 clamp(2rem, 5vw, 3rem); }
 .orders [lang=ar], .orders .cta { font-family: "Atkinson Hyperlegible", "Segoe UI", "Geeza Pro", "Noto Sans Arabic", Tahoma, sans-serif; }
 .orders h4 [lang=ar] { font-size: 1.2rem; }
 .orders .cta { margin-top: 0.3rem; }
@@ -370,7 +375,7 @@ figcaption { margin-top: 1.1rem; font-family: var(--f-mono); font-size: 0.74rem;
 .plain small { display: block; color: var(--ink-soft); font-size: 0.9rem; }
 
 /* ---------- Contact ---------- */
-.contact { padding: clamp(2.5rem, 6vw, 4rem) 0; border-top: 0.5rem solid var(--yellow); }
+.contact { padding: clamp(2.5rem, 6vw, 4rem) 0; }
 .contact .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: clamp(2rem, 5vw, 4rem); align-items: start; }
 .contact h1, .contact h2 { font-size: clamp(2.25rem, 5vw, 3.5rem); font-weight: 700; margin-bottom: 0.8rem; color: var(--yellow); }
 .contact .links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
@@ -479,6 +484,7 @@ footer .fine { font-family: var(--f-mono); font-size: 0.72rem; line-height: 1.7;
   .orders .cta { border: 1px solid #000; }
   .shot, .diagram, .now li, .card, .facts li { box-shadow: none; }
   .contact { border-top: 1px solid #000; }
+  .lattice { display: none; }
   .contact form { display: none; }
   .contact .links a { border-color: #000; }
 }
