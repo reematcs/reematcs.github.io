@@ -1,0 +1,3 @@
+# The contact file is for visitors to save, not for search engines.
+User-agent: *
+Disallow: /assets/rtm-3d-prints.vcf
